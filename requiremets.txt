@@ -1,0 +1,5 @@
+fastapi
+motor
+passlib
+python-jose
+python-multipart
